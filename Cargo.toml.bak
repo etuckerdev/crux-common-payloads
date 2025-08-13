@@ -1,0 +1,12 @@
+[package]
+name = "crux-common-payloads"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+chrono.workspace = true
+crux-macros = { version = "0.1.0", path = "../crux-macros" }
+serde.workspace = true
+serde_json.workspace = true
+serde_yaml = "0.9"
+uuid.workspace = true
